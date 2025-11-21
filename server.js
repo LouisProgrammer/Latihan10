@@ -15,3 +15,5 @@ app.listen(PORT, () => {
 // Routes
 const userRoutes = require('./routes/user.routes');
 app.use('/api/users', userRoutes);
+const productRoutes = require('./routes/products.routes');
+app.use('/api/products', productRoutes);
