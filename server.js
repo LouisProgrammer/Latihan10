@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const app = express();
 const PORT = 8001;
@@ -17,3 +18,5 @@ const userRoutes = require('./routes/user.routes');
 app.use('/api/users', userRoutes);
 const productRoutes = require('./routes/products.routes');
 app.use('/api/products', productRoutes);
+const authRoutes = require("./routes/auth.routes");
+app.use('/api/auth', authRoutes);
